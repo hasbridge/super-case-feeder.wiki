@@ -1,5 +1,5 @@
 # Step 1
-Attach the cam track to the mounting bracket using 3 M4x25mm screws.
+Attach the cam track to the mounting bracket using 3 M4x25mm screws. Press the 1/4" nut into the recess for it.
 ![](https://i.imgur.com/shoVNKt.jpg)
 
 # Step 2
