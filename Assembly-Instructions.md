@@ -43,7 +43,7 @@ Slide the case dropper into the upper assembly dovetail slot.
 ![](https://i.imgur.com/5U4TIFB.jpg)
 
 # Step 12
-Snap the collator bowl onto the collator base.
+Snap the collator bowl onto the collator base. This is simply a friction fit, but can be glued together if needed.
 ![](https://i.imgur.com/3jrlsN8.jpg)
 
 # Step 13
