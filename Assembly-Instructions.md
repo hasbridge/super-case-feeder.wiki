@@ -35,7 +35,7 @@ Thread the 1/4" bolt through the tube stand base and riser, and then attach the 
 ![](https://i.imgur.com/D4U7iJO.jpg)
 
 # Step 10
-Assemble the case dropper using an M3x50 bolt, inserted from the top down. The screw can be a loose it, it's mostly just being used as a hinge pin, and cannot fall out once assembled.
+Assemble the case dropper using an M3x50 bolt, inserted from the top down. The screw can be a loose fit, it's mostly just being used as a hinge pin and cannot fall out once assembled.
 ![](https://i.imgur.com/eoFARCB.jpg)
 
 # Step 11
