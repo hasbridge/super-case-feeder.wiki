@@ -55,3 +55,4 @@ Mount the assembled case feeder to the press using 1/4-20 x 3/4" bolts and fende
 
 # Step 15
 Insert the lee case feeder tubes into the tube selector, and then slide the collator assembly onto the tubes. The tubes should slide in easily, without needing to force them in. The case feeder is now ready to use. If collating smaller cases such as 9mm or 380 ACP, drop the collator insert into the collator to help orient cases upright.
+![](https://i.imgur.com/RkzS3Kk.jpg)
