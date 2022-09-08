@@ -13,6 +13,7 @@ Slide the upper slider onto the upper body, and install the Hillman #6 spring. D
 # Step 4
 Put an M4x25mm screw through the bellcrank, making sure not to overtighten it. The bellcrank and slide assembly should move freely, and spring back freely.
 ![](https://i.imgur.com/OzKeKXI.jpg)
+![](https://i.imgur.com/evmT1io.jpg)
 
 # Step 5
 Attach the upper body to the cam track using an M4x25mm screw.
