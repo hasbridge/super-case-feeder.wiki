@@ -13,7 +13,6 @@ Slide the upper slider onto the upper body, and install the Hillman #6 spring. D
 # Step 4
 Put an M4x25mm screw through the bellcrank, making sure not to overtighten it. The bellcrank and slide assembly should move freely, and spring back freely.
 ![](https://i.imgur.com/OzKeKXI.jpg)
-![](https://i.imgur.com/evmT1io.jpg)
 
 # Step 5
 Attach the upper body to the cam track using an M4x25mm screw.
@@ -56,7 +55,9 @@ Assemble the lower slider using an M3x50 screw and Hillman #9 spring. Attach the
 Mount the assembled case feeder to the press using 1/4-20 x 3/4" bolts and fender washers. Now the lower slider can be installed with the press ram partially raised, until the hole in the cam track lines up with the slider bearing. The slider nose will need to be adjusted so that it clears the upper insert, and pushes a case into the shell plate smoothly.
 
 # Step 15
-Insert the lee case feeder tubes into the tube selector, and then slide the collator assembly onto the tubes. The tubes should slide in easily, without needing to force them in. The case feeder is now ready to use. If collating smaller cases such as 9mm or 380 ACP, drop the collator insert into the collator to help orient cases upright. 
+Insert the lee case feeder tubes into the tube selector, and then slide the collator assembly onto the tubes. The tubes should slide in easily, without needing to force them in. The case feeder is now ready to use. If collating smaller cases such as 9mm or 380 ACP, drop the collator insert into the collator to help orient cases upright.
+![](https://i.imgur.com/RkzS3Kk.jpg)
 
 To remove the slider for hand-feeding cases, simply raise the press ram until the bearing lines up with the cutout in the cam track, and pull the slider out. There is a railed section on the back of the upper body for storing the slider when not in use - simply slide it onto the rail section nose-up.
-![](https://i.imgur.com/RkzS3Kk.jpg)
+
+![](https://i.imgur.com/evmT1io.jpg)
