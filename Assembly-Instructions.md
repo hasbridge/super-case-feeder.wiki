@@ -33,6 +33,7 @@ Attach the detent to the tube stand base.
 # Step 9
 Thread the 1/4" bolt through the tube stand base and riser, and then attach the tube stand assembly to the cam track using the 1/4" bolt and 1/4" nut.
 ![](https://i.imgur.com/D4U7iJO.jpg)
+![](https://i.imgur.com/MoeOtQv.jpg)
 
 # Step 10
 Assemble the case dropper using an M3x50 bolt, inserted from the top down. The screw can be a loose fit, it's mostly just being used as a hinge pin and cannot fall out once assembled.
