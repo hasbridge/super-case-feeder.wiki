@@ -48,7 +48,7 @@ Snap the collator bowl onto the collator base. This is simply a friction fit, bu
 ![](https://i.imgur.com/3jrlsN8.jpg)
 
 # Step 13
-Assemble the lower slider using an M3x50 screw and Hillman #9 spring. Attach the 624 roller bearing to the slider using an M4x15 screw.
+Assemble the lower slider using an M3x50 screw and Hillman #9 spring. This screw should be adjusted once the feeder is fully assembled and mounted on the press, since it controls how far into the shell plate each casing is pushed. Attach the 624 roller bearing to the slider using an M4x15 screw.
 ![](https://i.imgur.com/q0fEkb7.jpg)
 
 # Step 14
